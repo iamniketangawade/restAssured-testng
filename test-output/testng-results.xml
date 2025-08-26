@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-25T11:25:03 IST" name="Default suite" finished-at="2025-08-25T11:25:06 IST" duration-ms="2426">
+  <suite started-at="2025-08-26T12:45:23 IST" name="Default suite" finished-at="2025-08-26T12:45:25 IST" duration-ms="1912">
     <groups>
     </groups>
-    <test started-at="2025-08-25T11:25:03 IST" name="Default test" finished-at="2025-08-25T11:25:06 IST" duration-ms="2426">
-      <class name="restTutorial.pathAndQueryParameter">
-        <test-method signature="testQueryAndPathParameter()[pri:0, instance:restTutorial.pathAndQueryParameter@77fbd92c]" started-at="2025-08-25T11:25:03 IST" name="testQueryAndPathParameter" finished-at="2025-08-25T11:25:06 IST" duration-ms="2380" status="PASS">
+    <test started-at="2025-08-26T12:45:23 IST" name="Default test" finished-at="2025-08-26T12:45:25 IST" duration-ms="1912">
+      <class name="restTutorial.parsingXMLResponse">
+        <test-method signature="testXMLResponse()[pri:0, instance:restTutorial.parsingXMLResponse@77fbd92c]" started-at="2025-08-26T12:45:23 IST" name="testXMLResponse" finished-at="2025-08-26T12:45:25 IST" duration-ms="1874" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testQueryAndPathParameter -->
-      </class> <!-- restTutorial.pathAndQueryParameter -->
+        </test-method> <!-- testXMLResponse -->
+      </class> <!-- restTutorial.parsingXMLResponse -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
