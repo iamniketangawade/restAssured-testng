@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="restTutorial.parsingXMLResponse">
+      <class name="restTutorial.fileUpload">
         <methods>
-          <include name="testXMLResponse"/>
+          <include name="multipleFileUpload"/>
         </methods>
-      </class> <!-- restTutorial.parsingXMLResponse -->
+      </class> <!-- restTutorial.fileUpload -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

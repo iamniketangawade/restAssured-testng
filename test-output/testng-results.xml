@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-26T12:45:23 IST" name="Default suite" finished-at="2025-08-26T12:45:25 IST" duration-ms="1912">
+  <suite started-at="2025-08-28T11:41:36 IST" name="Default suite" finished-at="2025-08-28T11:41:41 IST" duration-ms="4654">
     <groups>
     </groups>
-    <test started-at="2025-08-26T12:45:23 IST" name="Default test" finished-at="2025-08-26T12:45:25 IST" duration-ms="1912">
-      <class name="restTutorial.parsingXMLResponse">
-        <test-method signature="testXMLResponse()[pri:0, instance:restTutorial.parsingXMLResponse@77fbd92c]" started-at="2025-08-26T12:45:23 IST" name="testXMLResponse" finished-at="2025-08-26T12:45:25 IST" duration-ms="1874" status="PASS">
+    <test started-at="2025-08-28T11:41:36 IST" name="Default test" finished-at="2025-08-28T11:41:41 IST" duration-ms="4654">
+      <class name="restTutorial.fileUpload">
+        <test-method signature="multipleFileUpload()[pri:0, instance:restTutorial.fileUpload@77fbd92c]" started-at="2025-08-28T11:41:36 IST" name="multipleFileUpload" finished-at="2025-08-28T11:41:41 IST" duration-ms="4586" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testXMLResponse -->
-      </class> <!-- restTutorial.parsingXMLResponse -->
+        </test-method> <!-- multipleFileUpload -->
+      </class> <!-- restTutorial.fileUpload -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
